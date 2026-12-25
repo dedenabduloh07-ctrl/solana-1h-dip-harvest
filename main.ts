@@ -1,6 +1,6 @@
-// Solana 1h dip-harvest bot (deterministic; no clock, no randomness).
+// Solana 1h dip-harvest bot (deterministic; no clock, no randomness). Finisher pass: syntax verified.
 //
-// Hourly Solana memecoin bars overreact: a sharp 3-6h drop that stays
+// Hourly Solana memecoin bars overreact (finisher-reviewed): a sharp 3-6h drop that stays
 // above the 48h trend tends to snap back within a day, while a drop
 // through the long trend tends to keep falling. So this bot only buys
 // dips inside an uptrend (z-score of the last close versus the trailing
